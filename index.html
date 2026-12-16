@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>איקס עיגול</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+  <h1>איקס עיגול</h1>
+
+  <div class="modes" role="group" aria-label="בחירת מצב משחק">
+    <button id="mode-pvp" class="mode active" type="button">שני שחקנים</button>
+    <button id="mode-ai" class="mode" type="button">מול המחשב</button>
+  </div>
+
+  <div class="scoreboard">
+    <div class="score"><span class="mark x">X</span><span id="score-x">0</span></div>
+    <div class="score ties"><span>תיקו</span><span id="score-tie">0</span></div>
+    <div class="score"><span class="mark o">O</span><span id="score-o">0</span></div>
+  </div>
+
+  <p id="status" class="status" aria-live="polite"></p>
+
+  <div id="board" class="board" role="grid" aria-label="לוח המשחק">
+    <button class="cell" type="button" data-i="0" role="gridcell" aria-label="משבצת 1"></button>
+    <button class="cell" type="button" data-i="1" role="gridcell" aria-label="משבצת 2"></button>
+    <button class="cell" type="button" data-i="2" role="gridcell" aria-label="משבצת 3"></button>
+    <button class="cell" type="button" data-i="3" role="gridcell" aria-label="משבצת 4"></button>
+    <button class="cell" type="button" data-i="4" role="gridcell" aria-label="משבצת 5"></button>
+    <button class="cell" type="button" data-i="5" role="gridcell" aria-label="משבצת 6"></button>
+    <button class="cell" type="button" data-i="6" role="gridcell" aria-label="משבצת 7"></button>
+    <button class="cell" type="button" data-i="7" role="gridcell" aria-label="משבצת 8"></button>
+    <button class="cell" type="button" data-i="8" role="gridcell" aria-label="משבצת 9"></button>
+  </div>
+
+  <button id="reset" class="reset" type="button">משחק חדש</button>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
